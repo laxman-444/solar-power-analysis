@@ -18,6 +18,9 @@ EDA of generation and weather sensor data from two solar plants (from 15 May 202
 - Plant 2 inverters vary much more in average daily yield.
 - Missing 15-minute rows: 3,030 (Plant 1) and 4,110 (Plant 2).
 
+## Dataset
+[Solar Power Generation Data (Kaggle)](https://www.kaggle.com/datasets/anikannal/solar-power-generation-data)
+
 ## Run
 1. `pip install -r requirements.txt`
 2. Put the 4 CSV files in a `Datasets/` folder next to the notebook.
